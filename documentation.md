@@ -1,3 +1,5 @@
+# Disclaimer : I used LLM to understand the different parts of the code and organize the project properly.
+
 # How the app works
 
 - Sequence Diagram
